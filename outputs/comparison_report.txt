@@ -1,0 +1,38 @@
+Cattle Weight Estimation — Model Comparison
+=======================================================
+Dataset  : sadhliroomyprime/cattle-weight-detection-model-dataset-12k
+Target   : live cattle weight (kg)
+Classes  : 61kg, 66kg, 68kg, 70kg, 71kg, 75kg, 76kg, 81kg, 83kg, 84kg, 86kg, 91kg, 92kg, 93kg, 95kg, 96kg, 99kg, 100kg, 101kg, 102kg, 103kg, 104kg, 105kg, 107kg, 108kg, 109kg, 110kg, 112kg, 113kg, 115kg, 116kg, 117kg, 118kg, 119kg, 120kg, 122kg, 123kg, 124kg, 126kg, 128kg, 129kg, 130kg, 131kg, 132kg, 134kg, 135kg, 136kg, 137kg, 138kg, 139kg, 140kg, 141kg, 142kg, 143kg, 144kg, 145kg, 146kg, 147kg, 148kg, 149kg, 150kg, 151kg, 153kg, 154kg, 155kg, 156kg, 157kg, 159kg, 160kg, 161kg, 163kg, 164kg, 165kg, 166kg, 167kg, 168kg, 169kg, 170kg, 172kg, 173kg, 174kg, 176kg, 177kg, 178kg, 180kg, 181kg, 183kg, 184kg, 185kg, 187kg, 188kg, 189kg, 190kg, 191kg, 192kg, 193kg, 194kg, 195kg, 197kg, 199kg, 200kg, 201kg, 202kg, 203kg, 204kg, 206kg, 207kg, 209kg, 211kg, 212kg, 213kg, 215kg, 216kg, 218kg, 219kg, 220kg, 223kg, 224kg, 226kg, 229kg, 234kg, 239kg, 240kg, 242kg, 244kg, 245kg, 247kg, 248kg, 253kg, 256kg, 261kg, 262kg, 268kg, 283kg, 291kg, 294kg, 297kg, 300kg, 312kg, 320kg, 335kg, 341kg, 376kg, 481kg
+
+
+  ══ Model Comparison ══
+  ────────────────────────────────────────
+
+  Metric          Regression           CNN
+  ────────────────────────────────────────
+  MAE              14.8839 <--     36.8601  
+  MSE            1078.5250 <--   2486.3813  
+  RMSE             32.8409 <--     49.8636  
+  R2                0.6052 <--      0.0899  
+  MAPE              9.3220 <--     24.8852  
+  ────────────────────────────────────────
+  <-- = best
+
+
+Regression
+------------------------------
+  MAE       14.8839 kg
+  MSE       1078.5250 kg²
+  RMSE      32.8409 kg
+  R2        0.6052 
+  MAPE      9.3220 %
+
+CNN
+------------------------------
+  MAE       36.8601 kg
+  MSE       2486.3813 kg²
+  RMSE      49.8636 kg
+  R2        0.0899 
+  MAPE      24.8852 %
+
+Lowest MAE: Regression
